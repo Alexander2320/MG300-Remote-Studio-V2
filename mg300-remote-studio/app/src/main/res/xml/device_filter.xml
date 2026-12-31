@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NUX MG-300 MKII: 1fc9:8260 (valores en decimal) -->
+    <usb-device vendor-id="8137" product-id="33376" />
+</resources>
