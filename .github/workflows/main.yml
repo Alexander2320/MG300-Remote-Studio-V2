@@ -1,0 +1,18 @@
+@@ -16,6 +16,10 @@ jobs:
+    name: Compile Android APK
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: MG300-Remote-Studio-V2/mg300-remote-studio
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+@@ -36,5 +40,5 @@ jobs:
+        uses: actions/upload-artifact@v4
+        with:
+          name: MG300-Remote-Studio
+          path: app/build/outputs/apk/debug/*.apk
+          path: MG300-Remote-Studio/mg300-remote-studio/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
